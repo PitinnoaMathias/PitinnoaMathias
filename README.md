@@ -1,16 +1,58 @@
-## Hi there 👋
+/* TRAIT DORÉ CENTRAL */
+.gold-divider {
+  width: 4px;
+  background: #d4af37;
+}
 
-<!--
-**PitinnoaMathias/PitinnoaMathias** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+/* DROITE */
+.card-right {
+  background: #111;
+  color: white;
+  flex: 2;
+  padding: 40px;
+}
 
-Here are some ideas to get you started:
+.name {
+  color: #d4af37;
+  font-size: 2em;
+  margin: 0;
+}
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+.title {
+  color: #ddd;
+  margin-top: 5px;
+}
+
+.bio {
+  color: #bbb;
+  margin-top: 15px;
+}
+
+/* CONTACT */
+.contact-info p {
+  margin: 8px 0;
+  color: #ddd;
+}
+
+.contact-info i {
+  color: #d4af37;
+  margin-right: 8px;
+}
+
+/* RÉSEAUX */
+.social-links {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.social {
+  color: #d4af37;
+  font-size: 1.5em;
+  transition: 0.3s;
+}
+
+.social:hover {
+  color: white;
+  transform: scale(1.2);
+}
